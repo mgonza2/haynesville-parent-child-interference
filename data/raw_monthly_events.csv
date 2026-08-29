@@ -1,0 +1,144 @@
+event_id,parent_luw,calendar_month,relative_month,phase,well_count,gas_mcf,source_file,source_url
+E01,615665,2022-10-01,-6,Pre,6,469972,replacement_luw_production_2022.csv,https://sonris.com/
+E01,615665,2022-11-01,-5,Pre,6,449460,replacement_luw_production_2022.csv,https://sonris.com/
+E01,615665,2022-12-01,-4,Pre,6,434533,replacement_luw_production_2022.csv,https://sonris.com/
+E01,615665,2023-01-01,-3,Pre,6,400976,replacement_luw_production_2023.csv,https://sonris.com/
+E01,615665,2023-02-01,-2,Pre,6,359590,replacement_luw_production_2023.csv,https://sonris.com/
+E01,615665,2023-03-01,-1,Pre,6,356248,replacement_luw_production_2023.csv,https://sonris.com/
+E01,615665,2023-04-01,0,Event,6,321818,replacement_luw_production_2023.csv,https://sonris.com/
+E01,615665,2023-05-01,1,Post,6,306357,replacement_luw_production_2023.csv,https://sonris.com/
+E01,615665,2023-06-01,2,Post,6,246123,replacement_luw_production_2023.csv,https://sonris.com/
+E01,615665,2023-07-01,3,Post,6,226754,replacement_luw_production_2023.csv,https://sonris.com/
+E01,615665,2023-08-01,4,Post,6,206595,replacement_luw_production_2023.csv,https://sonris.com/
+E01,615665,2023-09-01,5,Post,6,181618,replacement_luw_production_2023.csv,https://sonris.com/
+E01,615665,2023-10-01,6,Post,6,173235,replacement_luw_production_2023.csv,https://sonris.com/
+E02,618131,2019-10-01,-6,Pre,1,427288,replacement_luw_production_2019(1).csv,https://sonris.com/
+E02,618131,2019-11-01,-5,Pre,1,418996,replacement_luw_production_2019(1).csv,https://sonris.com/
+E02,618131,2019-12-01,-4,Pre,1,427534,replacement_luw_production_2019(1).csv,https://sonris.com/
+E02,618131,2020-01-01,-3,Pre,1,442809,replacement_luw_production_2020.csv,https://sonris.com/
+E02,618131,2020-02-01,-2,Pre,1,419024,replacement_luw_production_2020.csv,https://sonris.com/
+E02,618131,2020-03-01,-1,Pre,1,412771,replacement_luw_production_2020.csv,https://sonris.com/
+E02,618131,2020-04-01,0,Event,1,396668,replacement_luw_production_2020.csv,https://sonris.com/
+E02,618131,2020-05-01,1,Post,1,384578,replacement_luw_production_2020.csv,https://sonris.com/
+E02,618131,2020-06-01,2,Post,1,356280,replacement_luw_production_2020.csv,https://sonris.com/
+E02,618131,2020-07-01,3,Post,1,363144,replacement_luw_production_2020.csv,https://sonris.com/
+E02,618131,2020-08-01,4,Post,1,355616,replacement_luw_production_2020.csv,https://sonris.com/
+E02,618131,2020-09-01,5,Post,1,316515,replacement_luw_production_2020.csv,https://sonris.com/
+E02,618131,2020-10-01,6,Post,1,286501,replacement_luw_production_2020.csv,https://sonris.com/
+E03,616960,2020-11-01,-6,Pre,6,955570,Oil and Gas Production Details(1).csv,https://sonris.com/
+E03,616960,2020-12-01,-5,Pre,6,973280,Oil and Gas Production Details(1).csv,https://sonris.com/
+E03,616960,2021-01-01,-4,Pre,6,916632,parent_luw_production_2021.csv,https://sonris.com/
+E03,616960,2021-02-01,-3,Pre,6,692048,parent_luw_production_2021.csv,https://sonris.com/
+E03,616960,2021-03-01,-2,Pre,6,825223,parent_luw_production_2021.csv,https://sonris.com/
+E03,616960,2021-04-01,-1,Pre,6,739923,parent_luw_production_2021.csv,https://sonris.com/
+E03,616960,2021-05-01,0,Event,6,732738,parent_luw_production_2021.csv,https://sonris.com/
+E03,616960,2021-06-01,1,Post,6,599162,parent_luw_production_2021.csv,https://sonris.com/
+E03,616960,2021-07-01,2,Post,6,575768,parent_luw_production_2021.csv,https://sonris.com/
+E03,616960,2021-08-01,3,Post,6,522839,parent_luw_production_2021.csv,https://sonris.com/
+E03,616960,2021-09-01,4,Post,6,463731,parent_luw_production_2021.csv,https://sonris.com/
+E03,616960,2021-10-01,5,Post,6,439322,parent_luw_production_2021.csv,https://sonris.com/
+E03,616960,2021-11-01,6,Post,6,394048,parent_luw_production_2021.csv,https://sonris.com/
+E04,616864,2023-04-01,-6,Pre,5,1617836,replacement_luw_production_2023.csv,https://sonris.com/
+E04,616864,2023-05-01,-5,Pre,5,1393822,replacement_luw_production_2023.csv,https://sonris.com/
+E04,616864,2023-06-01,-4,Pre,5,1186072,replacement_luw_production_2023.csv,https://sonris.com/
+E04,616864,2023-07-01,-3,Pre,5,1033738,replacement_luw_production_2023.csv,https://sonris.com/
+E04,616864,2023-08-01,-2,Pre,5,921256,replacement_luw_production_2023.csv,https://sonris.com/
+E04,616864,2023-09-01,-1,Pre,5,123112,replacement_luw_production_2023.csv,https://sonris.com/
+E04,616864,2023-10-01,0,Event,5,934145,replacement_luw_production_2023.csv,https://sonris.com/
+E04,616864,2023-11-01,1,Post,5,809762,replacement_luw_production_2023.csv,https://sonris.com/
+E04,616864,2023-12-01,2,Post,5,721486,replacement_luw_production_2023.csv,https://sonris.com/
+E04,616864,2024-01-01,3,Post,5,603066,replacement_luw_production_2024.csv,https://sonris.com/
+E04,616864,2024-02-01,4,Post,5,525595,replacement_luw_production_2024.csv,https://sonris.com/
+E04,616864,2024-03-01,5,Post,5,519676,replacement_luw_production_2024.csv,https://sonris.com/
+E04,616864,2024-04-01,6,Post,5,433304,replacement_luw_production_2024.csv,https://sonris.com/
+E05,615402,2019-09-01,-6,Pre,5,884780,parent_luw_production_2019.csv,https://sonris.com/
+E05,615402,2019-10-01,-5,Pre,5,856278,parent_luw_production_2019.csv,https://sonris.com/
+E05,615402,2019-11-01,-4,Pre,5,769809,parent_luw_production_2019.csv,https://sonris.com/
+E05,615402,2019-12-01,-3,Pre,5,735168,parent_luw_production_2019.csv,https://sonris.com/
+E05,615402,2020-01-01,-2,Pre,5,682967,Oil and Gas Production Details(1).csv,https://sonris.com/
+E05,615402,2020-02-01,-1,Pre,5,558928,Oil and Gas Production Details(1).csv,https://sonris.com/
+E05,615402,2020-03-01,0,Event,5,601125,Oil and Gas Production Details(1).csv,https://sonris.com/
+E05,615402,2020-04-01,1,Post,5,542208,Oil and Gas Production Details(1).csv,https://sonris.com/
+E05,615402,2020-05-01,2,Post,5,523466,Oil and Gas Production Details(1).csv,https://sonris.com/
+E05,615402,2020-06-01,3,Post,5,475152,Oil and Gas Production Details(1).csv,https://sonris.com/
+E05,615402,2020-07-01,4,Post,5,458961,Oil and Gas Production Details(1).csv,https://sonris.com/
+E05,615402,2020-08-01,5,Post,5,430813,Oil and Gas Production Details(1).csv,https://sonris.com/
+E05,615402,2020-09-01,6,Post,5,392882,Oil and Gas Production Details(1).csv,https://sonris.com/
+E06,616120,2016-11-01,-6,Pre,1,169332,parent_luw_production_2016_tail.csv,https://sonris.com/
+E06,616120,2016-12-01,-5,Pre,1,164665,parent_luw_production_2016_tail.csv,https://sonris.com/
+E06,616120,2017-01-01,-4,Pre,1,156273,Oil and Gas Production Details (1).csv,https://sonris.com/
+E06,616120,2017-02-01,-3,Pre,1,129628,Oil and Gas Production Details (1).csv,https://sonris.com/
+E06,616120,2017-03-01,-2,Pre,1,136540,Oil and Gas Production Details (1).csv,https://sonris.com/
+E06,616120,2017-04-01,-1,Pre,1,126354,Oil and Gas Production Details (1).csv,https://sonris.com/
+E06,616120,2017-05-01,0,Event,1,71268,Oil and Gas Production Details (1).csv,https://sonris.com/
+E06,616120,2017-06-01,1,Post,1,90229,Oil and Gas Production Details (1).csv,https://sonris.com/
+E06,616120,2017-07-01,2,Post,1,122800,Oil and Gas Production Details (1).csv,https://sonris.com/
+E06,616120,2017-08-01,3,Post,1,107991,Oil and Gas Production Details (1).csv,https://sonris.com/
+E06,616120,2017-09-01,4,Post,1,97341,Oil and Gas Production Details (1).csv,https://sonris.com/
+E06,616120,2017-10-01,5,Post,1,95036,Oil and Gas Production Details (1).csv,https://sonris.com/
+E06,616120,2017-11-01,6,Post,1,86847,Oil and Gas Production Details (1).csv,https://sonris.com/
+E07,616893,2022-02-01,-6,Pre,4,342243,replacement_luw_production_2022.csv,https://sonris.com/
+E07,616893,2022-03-01,-5,Pre,4,343695,replacement_luw_production_2022.csv,https://sonris.com/
+E07,616893,2022-04-01,-4,Pre,4,318920,replacement_luw_production_2022.csv,https://sonris.com/
+E07,616893,2022-05-01,-3,Pre,4,271687,replacement_luw_production_2022.csv,https://sonris.com/
+E07,616893,2022-06-01,-2,Pre,4,101061,replacement_luw_production_2022.csv,https://sonris.com/
+E07,616893,2022-07-01,-1,Pre,4,254519,replacement_luw_production_2022.csv,https://sonris.com/
+E07,616893,2022-08-01,0,Event,4,248817,replacement_luw_production_2022.csv,https://sonris.com/
+E07,616893,2022-09-01,1,Post,4,288593,replacement_luw_production_2022.csv,https://sonris.com/
+E07,616893,2022-10-01,2,Post,4,281808,replacement_luw_production_2022.csv,https://sonris.com/
+E07,616893,2022-11-01,3,Post,4,257670,replacement_luw_production_2022.csv,https://sonris.com/
+E07,616893,2022-12-01,4,Post,4,237986,replacement_luw_production_2022.csv,https://sonris.com/
+E07,616893,2023-01-01,5,Post,4,225554,replacement_luw_production_2023.csv,https://sonris.com/
+E07,616893,2023-02-01,6,Post,4,209314,replacement_luw_production_2023.csv,https://sonris.com/
+E08,617209,2019-05-01,-6,Pre,2,85293,replacement_luw_production_2019(1).csv,https://sonris.com/
+E08,617209,2019-06-01,-5,Pre,2,80127,replacement_luw_production_2019(1).csv,https://sonris.com/
+E08,617209,2019-07-01,-4,Pre,2,78953,replacement_luw_production_2019(1).csv,https://sonris.com/
+E08,617209,2019-08-01,-3,Pre,2,41190,replacement_luw_production_2019(1).csv,https://sonris.com/
+E08,617209,2019-09-01,-2,Pre,2,70747,replacement_luw_production_2019(1).csv,https://sonris.com/
+E08,617209,2019-10-01,-1,Pre,2,65517,replacement_luw_production_2019(1).csv,https://sonris.com/
+E08,617209,2019-11-01,0,Event,2,61978,replacement_luw_production_2019(1).csv,https://sonris.com/
+E08,617209,2019-12-01,1,Post,2,62452,replacement_luw_production_2019(1).csv,https://sonris.com/
+E08,617209,2020-01-01,2,Post,2,59641,replacement_luw_production_2020.csv,https://sonris.com/
+E08,617209,2020-02-01,3,Post,2,18810,replacement_luw_production_2020.csv,https://sonris.com/
+E08,617209,2020-03-01,4,Post,2,77709,replacement_luw_production_2020.csv,https://sonris.com/
+E08,617209,2020-04-01,5,Post,2,99903,replacement_luw_production_2020.csv,https://sonris.com/
+E08,617209,2020-05-01,6,Post,2,71824,replacement_luw_production_2020.csv,https://sonris.com/
+E09,617225,2023-12-01,-6,Pre,1,178369,replacement_luw_production_2023.csv,https://sonris.com/
+E09,617225,2024-01-01,-5,Pre,1,167536,replacement_luw_production_2024.csv,https://sonris.com/
+E09,617225,2024-02-01,-4,Pre,1,155014,replacement_luw_production_2024.csv,https://sonris.com/
+E09,617225,2024-03-01,-3,Pre,1,163254,replacement_luw_production_2024.csv,https://sonris.com/
+E09,617225,2024-04-01,-2,Pre,1,76448,replacement_luw_production_2024.csv,https://sonris.com/
+E09,617225,2024-05-01,-1,Pre,1,90283,replacement_luw_production_2024.csv,https://sonris.com/
+E09,617225,2024-06-01,0,Event,1,78251,replacement_luw_production_2024.csv,https://sonris.com/
+E09,617225,2024-07-01,1,Post,1,101567,replacement_luw_production_2024.csv,https://sonris.com/
+E09,617225,2024-08-01,2,Post,1,112143,replacement_luw_production_2024.csv,https://sonris.com/
+E09,617225,2024-09-01,3,Post,1,106810,replacement_luw_production_2024.csv,https://sonris.com/
+E09,617225,2024-10-01,4,Post,1,109032,replacement_luw_production_2024.csv,https://sonris.com/
+E09,617225,2024-11-01,5,Post,1,100931,replacement_luw_production_2024.csv,https://sonris.com/
+E09,617225,2024-12-01,6,Post,1,112069,replacement_luw_production_2024.csv,https://sonris.com/
+E10,617185,2021-06-01,-6,Pre,3,39523,parent_luw_production_2021.csv,https://sonris.com/
+E10,617185,2021-07-01,-5,Pre,3,42276,parent_luw_production_2021.csv,https://sonris.com/
+E10,617185,2021-08-01,-4,Pre,3,40544,parent_luw_production_2021.csv,https://sonris.com/
+E10,617185,2021-09-01,-3,Pre,3,37673,parent_luw_production_2021.csv,https://sonris.com/
+E10,617185,2021-10-01,-2,Pre,3,38997,parent_luw_production_2021.csv,https://sonris.com/
+E10,617185,2021-11-01,-1,Pre,3,54125,parent_luw_production_2021.csv,https://sonris.com/
+E10,617185,2021-12-01,0,Event,3,49575,parent_luw_production_2021.csv,https://sonris.com/
+E10,617185,2022-01-01,1,Post,3,49661,parent_luw_production_2022.csv,https://sonris.com/
+E10,617185,2022-02-01,2,Post,3,42141,parent_luw_production_2022.csv,https://sonris.com/
+E10,617185,2022-03-01,3,Post,3,42945,parent_luw_production_2022.csv,https://sonris.com/
+E10,617185,2022-04-01,4,Post,3,36705,parent_luw_production_2022.csv,https://sonris.com/
+E10,617185,2022-05-01,5,Post,3,41724,parent_luw_production_2022.csv,https://sonris.com/
+E10,617185,2022-06-01,6,Post,3,38867,parent_luw_production_2022.csv,https://sonris.com/
+E11,615962,2024-01-01,-6,Pre,4,146576,remaining_parent_luw_production_2024.csv,https://sonris.com/
+E11,615962,2024-02-01,-5,Pre,4,136249,remaining_parent_luw_production_2024.csv,https://sonris.com/
+E11,615962,2024-03-01,-4,Pre,4,142343,remaining_parent_luw_production_2024.csv,https://sonris.com/
+E11,615962,2024-04-01,-3,Pre,4,130770,remaining_parent_luw_production_2024.csv,https://sonris.com/
+E11,615962,2024-05-01,-2,Pre,4,90523,remaining_parent_luw_production_2024.csv,https://sonris.com/
+E11,615962,2024-06-01,-1,Pre,4,118569,remaining_parent_luw_production_2024.csv,https://sonris.com/
+E11,615962,2024-07-01,0,Event,4,133508,remaining_parent_luw_production_2024.csv,https://sonris.com/
+E11,615962,2024-08-01,1,Post,4,130156,remaining_parent_luw_production_2024.csv,https://sonris.com/
+E11,615962,2024-09-01,2,Post,4,121288,remaining_parent_luw_production_2024.csv,https://sonris.com/
+E11,615962,2024-10-01,3,Post,4,123649,remaining_parent_luw_production_2024.csv,https://sonris.com/
+E11,615962,2024-11-01,4,Post,4,116035,remaining_parent_luw_production_2024.csv,https://sonris.com/
+E11,615962,2024-12-01,5,Post,4,120810,remaining_parent_luw_production_2024.csv,https://sonris.com/
+E11,615962,2025-01-01,6,Post,4,118957,parent_luw_615962_jan2025.csv,https://sonris.com/

@@ -1,0 +1,10 @@
+# Required to run the final analysis: python src/final_event_analysis.py
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+
+# NOT required. src/screening_archive/select_replacement_candidates.py uses requests to
+# query the public SONRIS ArcGIS service. That script is an archived methodological
+# record, not part of the final reproducible pipeline, and will not run from a fresh
+# clone regardless, so requests is deliberately left out of this file.
+# requests>=2.31

@@ -1,0 +1,5 @@
+group,definition,n,pearson_r_timing_vs_deviation,spearman_rho_timing_vs_deviation,median_deviation,median_deviation_pct,mean_deviation,mean_deviation_pct,n_positive,n_negative,events
+A. All QC-passing events,Every event that passed the stable-unit screen.,11,-0.1413,0.3000,0.1517,15.1695,1.1687,116.8724,7,4,E01 E02 E03 E04 E05 E06 E07 E08 E09 E10 E11
+B. Excluding LUW 616864 anomaly,Drops the pre-flagged operational-anomaly event.,10,0.2346,0.4424,0.1055,10.5529,0.3812,38.1155,6,4,E01 E02 E03 E05 E06 E07 E08 E09 E10 E11
+"C. Strong + Moderate, excluding anomaly",Primary tier: baseline R-squared >= 0.40 and no anomaly flag.,6,0.5590,0.8857,0.1055,10.5529,0.3208,32.0758,4,2,E01 E03 E05 E06 E09 E11
+D. Strong baselines only,Baseline R-squared >= 0.70 and no anomaly flag.,4,0.9871,0.8000,0.1055,10.5529,0.3731,37.3132,3,1,E01 E05 E06 E09

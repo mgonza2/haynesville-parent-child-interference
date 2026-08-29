@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Excel / Office temporary lock files
+~$*.xlsx
+~$*.xls
+~$*.docx
+.~lock.*#
+
+# Working and intermediate data that is not part of the published analysis
+data/screening/
+scratch/
+*.tmp
+*.bak
+
+# Note: final CSVs under data/ and analysis/, all figures under figures/,
+# and the master workbook under analysis/ are tracked deliberately.

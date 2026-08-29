@@ -1,0 +1,25 @@
+check,group,removed_event,variable,n,pearson_r,spearman_rho
+leave_one_out,"C. Strong + Moderate, excluding anomaly",(none),timing_gap_months,6,0.5590,0.8857
+leave_one_out,"C. Strong + Moderate, excluding anomaly",E01,timing_gap_months,5,0.4889,0.8000
+leave_one_out,"C. Strong + Moderate, excluding anomaly",E03,timing_gap_months,5,0.5085,0.8000
+leave_one_out,"C. Strong + Moderate, excluding anomaly",E05,timing_gap_months,5,0.5473,0.9000
+leave_one_out,"C. Strong + Moderate, excluding anomaly",E06,timing_gap_months,5,0.5392,0.9000
+leave_one_out,"C. Strong + Moderate, excluding anomaly",E09,timing_gap_months,5,0.9201,0.9000
+leave_one_out,"C. Strong + Moderate, excluding anomaly",E11,timing_gap_months,5,0.9877,0.9000
+leave_one_out,D. Strong baselines only,(none),timing_gap_months,4,0.9871,0.8000
+leave_one_out,D. Strong baselines only,E01,timing_gap_months,3,0.9839,0.5000
+leave_one_out,D. Strong baselines only,E05,timing_gap_months,3,0.9917,1.0000
+leave_one_out,D. Strong baselines only,E06,timing_gap_months,3,0.9991,1.0000
+leave_one_out,D. Strong baselines only,E09,timing_gap_months,3,0.7579,0.5000
+alternative_correlate,B. Excluding LUW 616864 anomaly,(none),timing_gap_months,10,0.2346,0.4424
+alternative_correlate,B. Excluding LUW 616864 anomaly,(none),baseline_decline_rate_monthly,10,-0.8422,-0.9152
+alternative_correlate,B. Excluding LUW 616864 anomaly,(none),expected_six_month_gas_mcf,10,-0.5066,-0.4061
+alternative_correlate,B. Excluding LUW 616864 anomaly,(none),approx_spacing_ft,10,0.1522,0.2242
+alternative_correlate,B. Excluding LUW 616864 anomaly,(none),parent_luw_well_count,10,-0.2015,-0.1667
+alternative_correlate,B. Excluding LUW 616864 anomaly,(none),baseline_r2,10,-0.0740,-0.0182
+alternative_correlate,"C. Strong + Moderate, excluding anomaly",(none),timing_gap_months,6,0.5590,0.8857
+alternative_correlate,"C. Strong + Moderate, excluding anomaly",(none),baseline_decline_rate_monthly,6,-0.9211,-0.8857
+alternative_correlate,"C. Strong + Moderate, excluding anomaly",(none),expected_six_month_gas_mcf,6,-0.6316,-0.7143
+alternative_correlate,"C. Strong + Moderate, excluding anomaly",(none),approx_spacing_ft,6,0.5162,0.8286
+alternative_correlate,"C. Strong + Moderate, excluding anomaly",(none),parent_luw_well_count,6,-0.6555,-0.7356
+alternative_correlate,"C. Strong + Moderate, excluding anomaly",(none),baseline_r2,6,-0.3678,-0.4857
